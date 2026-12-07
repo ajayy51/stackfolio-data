@@ -4,8 +4,8 @@
   "login": "ajayy51",
   "avatar_url": "https://raw.githubusercontent.com/ajayy51/stackfolio-data/main/assets/profile.jpg",
   "full_name": "AJAY RAY SAMALA",
-  "headline": "Innovation begins, with a single line.",
-  "bio": "AI Developer, Vibe Coding and Stuff",
+  "headline": "Building practical AI applications and intelligent systems.",
+  "bio": "AI Application Developer focused on Python, backend integrations, RAG, computer vision, and automation.",
   "status": "Status: Open to Opportunities",
   "brand": "STACKFOLIO",
   "resume_label": "Download Resume",
@@ -20,71 +20,96 @@
   "contact_url": "https://www.linkedin.com/in/ajayraysamala",
   "project_links": {
     "project-1": {
-      "demo": "https://stackfolio.pages.dev/",
+      "demo": "https://stackfolio.lol",
       "github": ""
     },
     "project-2": {
       "demo": "https://pypi.org/project/pyezml/",
       "github": "https://github.com/ajayy51/pyezml"
+    },
+    "proj-1772371349209": {
+      "demo": "",
+      "github": "https://github.com/ajayy51/localmind"
+    },
+    "project-howismybusiness": {
+      "demo": "https://howismybusiness.vercel.app",
+      "github": ""
+    },
+    "project-vlan-agent": {
+      "demo": "",
+      "github": ""
+    },
+    "project-computer-vision": {
+      "demo": "",
+      "github": ""
     }
   },
   "about": [
-    "\n        \n        \n        \n        \n        \n        \n        \n        CS graduate in AI & ML turning data and ideas into deployable AI solutions\n      \n      \n      \n      \n      \n      \n      \n      "
+    "AI Application Developer at Teleperformance, building Python-based AI applications, backend integrations, document intelligence workflows, and computer vision solutions. I enjoy turning practical problems into deployable software using APIs, RAG, machine learning, and automation."
   ],
   "projects": [
     {
       "id": "project-1",
-      "number": "\n          \n          \n          \n          \n          \n          \n          \n          StackFolio\n        \n        \n        \n        \n        \n        \n        \n        ",
-      "title": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Stackfolio — GitHub-Native Developer Portfolio\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "desc": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        A customizable developer portfolio with inline editing, GitHub-backed storage, and responsive design.\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
+      "number": "Stackfolio",
+      "title": "Stackfolio — GitHub-Native Developer Portfolio",
+      "desc": "A customizable developer portfolio with inline editing and GitHub-backed storage. Uses each user's GitHub repository to store profile data and assets, with a serverless architecture and responsive UI.",
       "status": "Live",
       "ribbon_status": "Project",
       "badge_status": "Live",
       "image_url": "",
       "skills": [
-        "Javascript",
+        "JavaScript",
         "HTML",
         "CSS",
-        "GitHub API"
+        "GitHub API",
+        "GitHub OAuth",
+        "Cloudflare Pages"
       ]
     },
     {
       "id": "project-2",
-      "number": "\n          \n          \n          \n          \n          \n          \n          \n          pyezml\n        \n        \n        \n        \n        \n        \n        \n        ",
-      "title": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        pyezml — Zero-Config Machine Learning\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "desc": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        An easy-to-use machine learning library that detects task type and builds optimized models automatically.\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
+      "number": "pyezml",
+      "title": "pyezml — Zero-Configuration Machine Learning",
+      "desc": "A beginner-friendly Python AutoML library that detects the task type, handles preprocessing, trains machine learning models, and provides predictions and evaluation metrics through a simple API. Published on PyPI.",
       "status": "Live",
       "ribbon_status": "Project",
       "badge_status": "Live",
       "image_url": "",
       "skills": [
-        "Python"
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "LightGBM",
+        "Random Forest",
+        "AutoML"
       ]
     },
     {
       "id": "proj-1772371349209",
-      "number": "\n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          Localmind\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        ",
-      "title": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        LocalMind — Private AI Memory Engine\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "desc": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        A privacy-first local RAG system that lets users chat with their personal documents completely offline\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
+      "number": "LocalMind",
+      "title": "LocalMind — Private AI Memory Engine",
+      "desc": "A local-first AI memory and document retrieval system. Combines semantic vector search with BM25 hybrid retrieval and reranking to retrieve relevant information from personal notes and documents.",
       "status": "On-Going",
       "ribbon_status": "Project",
       "badge_status": "On-Going",
       "image_url": "",
       "skills": [
         "Python",
-        "Vector DB",
-        "Ollama",
+        "RAG",
+        "FAISS",
+        "BM25",
         "Sentence Transformers",
-        "RAG"
+        "Cross-Encoder Reranking",
+        "OCR"
       ]
     },
     {
       "id": "proj-1772649500433",
-      "number": "\n          \n          \n          \n          \n          \n          \n          Emotion detection \n        \n        \n        \n        \n        \n        \n        ",
-      "title": "\n        \n        \n        \n        \n        \n        \n        Emotion Detection in Customer Feedback\n      \n      \n      \n      \n      \n      \n      ",
-      "desc": "\n        \n        \n        \n        \n        \n        \n        Developed a machine learning system that analyzes customer feedback and classifies emotions such as Joy, Sadness, Anger, Fear, and Surprise. Built with Python, NLP, and Flask, the application supports both real-time text input and CSV batch analysis to help businesses understand customer sentiment.\n      \n      \n      \n      \n      \n      \n      ",
+      "number": "Emotion Detection",
+      "title": "Emotion Detection in Customer Feedback",
+      "desc": "A machine learning application that classifies customer feedback into emotions such as joy, sadness, anger, fear, and surprise. Supports real-time text input and CSV batch analysis.",
       "status": "Finished",
-      "ribbon_status": "NEW",
+      "ribbon_status": "Project",
       "badge_status": "Finished",
       "image_url": "",
       "skills": [
@@ -92,52 +117,108 @@
         "NLP",
         "NLTK",
         "Scikit-learn",
-        "TF-IDF vectorization",
+        "TF-IDF",
         "Flask"
       ]
     },
     {
       "id": "proj-1772649757696",
-      "number": "\n          \n          \n          \n          \n          \n          \n          Alzheimer’s Detection\n        \n        \n        \n        \n        \n        \n        ",
-      "title": "\n        \n        \n        \n        \n        \n        \n        Alzheimer’s Disease Detection\n      \n      \n      \n      \n      \n      \n      ",
-      "desc": "\n        \n        \n        \n        \n        \n        \n        Developed a deep learning model to detect Alzheimer’s disease from brain MRI scans using Vision Transformers. The system analyzes medical images and classifies patients into different stages, assisting in early diagnosis and medical decision support.\n      \n      \n      \n      \n      \n      \n      ",
+      "number": "Alzheimer’s Detection",
+      "title": "Alzheimer’s Disease Detection",
+      "desc": "A deep learning project that analyzes brain MRI scans and classifies Alzheimer's disease stages using Vision Transformers.",
       "status": "Finished",
-      "ribbon_status": "NEW",
+      "ribbon_status": "Project",
       "badge_status": "Finished",
       "image_url": "",
       "skills": [
         "Python",
-        "Transformers",
-        "Vision Transformers",
         "Deep Learning",
-        "Hugging Face Transformer",
+        "Vision Transformers",
+        "PyTorch",
+        "Hugging Face Transformers",
         "Flask"
+      ]
+    },
+    {
+      "id": "project-howismybusiness",
+      "number": "HowIsMyBusiness",
+      "title": "HowIsMyBusiness — Business Management SaaS",
+      "desc": "A business management application for products, customers, billing, invoices, and customer analytics. Includes invoice PDF generation, shareable invoice links, WhatsApp sharing, and customer-segment campaign workflows.",
+      "status": "Live",
+      "ribbon_status": "Project",
+      "badge_status": "Live",
+      "image_url": "",
+      "skills": [
+        "Next.js",
+        "React",
+        "Supabase",
+        "PostgreSQL",
+        "JavaScript",
+        "WhatsApp Integration"
+      ]
+    },
+    {
+      "id": "project-vlan-agent",
+      "number": "ServiceNow VLAN Agent",
+      "title": "ServiceNow VLAN Change — AI-Assisted Network Operations",
+      "desc": "An AI-assisted, human-in-the-loop workflow for ServiceNow VLAN change requests. Validates device and port details, checks VLAN availability, requests approval before execution, performs post-change verification, and records status updates.",
+      "status": "Built",
+      "ribbon_status": "Project",
+      "badge_status": "Built",
+      "image_url": "",
+      "skills": [
+        "Python",
+        "Paramiko",
+        "ServiceNow REST API",
+        "n8n",
+        "Webhooks",
+        "LLM Integration",
+        "Network Automation"
+      ]
+    },
+    {
+      "id": "project-computer-vision",
+      "number": "Computer Vision",
+      "title": "Restricted-Object Detection and Tracking",
+      "desc": "A computer vision solution for detecting restricted objects across office floors. Work includes annotating custom datasets, training and fine-tuning YOLO models, applying SAHI for sliced inference, and tracking detections with ByteTrack.",
+      "status": "In Progress",
+      "ribbon_status": "Work",
+      "badge_status": "In Progress",
+      "image_url": "",
+      "skills": [
+        "Python",
+        "Computer Vision",
+        "YOLO",
+        "Object Detection",
+        "Transformers",
+        "SAHI",
+        "ByteTrack"
       ]
     }
   ],
   "experience": [
     {
-      "role": "\n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          AI App Developer\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        ",
-      "company": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Teleperformance\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "duration": "\n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          2025 — Present\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        ",
-      "location": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Onsite\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "points": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Engineered machine learning models for real-time speech analysis to automatically detect and classify\ncustomer issues. Built and integrated an AI-driven speech processing pipeline with ServiceNow, automating ticket\ncreation and reducing manual intervention. Designed an end-to-end AI incident management workflow, improving operational efficiency and\nresponse time. Collaborated cross-functionally to deploy scalable AI solutions in a production environment. \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      "
+      "role": "AI Application Developer",
+      "company": "Teleperformance",
+      "duration": "June 2025 — Present",
+      "location": "Hyderabad, India",
+      "points": "Build Python-based AI applications and backend integrations using REST APIs, request validation, structured responses, and exception handling. Integrate ServiceNow REST APIs and webhooks with n8n workflows for ticket validation, approvals, execution, and status updates. Develop document-processing and semantic retrieval workflows using embeddings and vector search for contextual question answering. Work on computer vision for restricted-object detection, including dataset annotation, YOLO training and fine-tuning, transformer-based models, SAHI inference, and ByteTrack tracking."
     }
   ],
   "education": [
     {
-      "degree": "\n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          B.Tech in Computer Science\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        ",
-      "school": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Malla Reddy University\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "duration": "\n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          \n          2021 — 2025\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        ",
-      "extra": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        CGPA: 9.11\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      "
+      "degree": "B.Tech in Computer Science",
+      "school": "Malla Reddy University",
+      "duration": "2021 — 2025",
+      "extra": "CGPA: 9.11"
     }
   ],
   "skills": {
     "languages": [
       "Python",
-      "Javascript",
-      "c",
-      "java"
+      "JavaScript",
+      "C",
+      "Java"
     ],
     "frameworks": [
       "React",
@@ -146,41 +227,50 @@
       "Flask"
     ],
     "databases": [
+      "PostgreSQL",
+      "Supabase",
       "MySQL",
       "MongoDB",
-      "FAISS"
+      "FAISS",
+      "ChromaDB"
     ],
     "devops": [
       "Docker",
-      "AWS",
       "GitHub Actions",
-      "Azure",
       "Git",
-      "Github"
+      "GitHub",
+      "AWS",
+      "Azure"
     ],
     "AIML": [
-      "MAchine Learning",
+      "Machine Learning",
       "Deep Learning",
       "RAG",
-      "OPENAI",
+      "OpenAI",
       "NLP",
-      "Pytorch",
+      "PyTorch",
       "Transformers",
-      "Hugging Face Transformer",
-      "Sentence Transformer",
-      "Langchain",
-      "ChromaDB",
-      "MLops"
+      "Hugging Face Transformers",
+      "Sentence Transformers",
+      "LangChain",
+      "Computer Vision",
+      "YOLO",
+      "SAHI",
+      "ByteTrack",
+      "Embeddings",
+      "Vector Search",
+      "BM25",
+      "MLOps"
     ]
   },
   "stats": [
     {
-      "value": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        5+\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      ",
-      "label": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Projects\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      "
+      "value": "8+",
+      "label": "Projects"
     },
     {
-      "value": "\n        \n        1.5",
-      "label": "\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        Years Exp\n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      \n      "
+      "value": "1.5+",
+      "label": "Years Exp"
     }
   ],
   "hidden_sections": [],
