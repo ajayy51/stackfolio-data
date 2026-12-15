@@ -260,7 +260,18 @@
       "Embeddings",
       "Vector Search",
       "BM25",
-      "MLOps"
+      "MLOps",
+      "Openlayer",
+      "LLM Evaluation",
+      "LLM & Agent Observability",
+      "AI Instrumentation",
+      "LLM Tracing",
+      "Evaluation Datasets",
+      "Evaluation Metrics",
+      "LLM Experimentation",
+      "Regression Evaluation",
+      "AI Safety Evaluation",
+      "Production Monitoring"
     ]
   },
   "stats": [
